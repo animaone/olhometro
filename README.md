@@ -10,6 +10,9 @@ Em tempos de crise, onde o **tamanho dos objetos começa a encolher**, o peso so
 
 Isso tem nome: **reduflação** (*shrinkflation*) — a arte silenciosa de entregar **menos produto pelo mesmo preço**. E ela acelera quando o custo de produção sobe, como acontece com o **preço do petróleo**, que encarece embalagens plásticas, transporte e toda a cadeia produtiva.
 
+<img width="400"  alt="image" src="https://github.com/user-attachments/assets/c9538a70-4c94-4adc-8f9e-873d905d5d13" />
+
+
 O **Olhômetro** é um userscript para **Shopee** e **AliExpress** que coloca uma placa de alerta na tela lembrando você de conferir o que realmente importa **antes de clicar em "Comprar"**.
 
 Uma placa amarela no canto inferior esquerdo. Simples. Teimosa. Necessária.
